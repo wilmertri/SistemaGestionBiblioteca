@@ -1,0 +1,2 @@
+1|1|modelos.Estudiante|2|2025-05-01|2025-05-08|ACTIVO
+2|1|modelos.Profesor|5|2025-05-10|2025-05-25|ACTIVO

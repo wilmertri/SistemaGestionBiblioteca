@@ -1,0 +1,6 @@
+1|Carlos Mendez|3201234567|cmendez@unisabana.edu.co|Ingenieria de Sistemas|Inteligencia Artificial
+2|Diana Rojas|3154567890|drojas@unisabana.edu.co|Matematicas|Calculo Diferencial
+3|Andres Molina|3169874521|amolina@unisabana.edu.co|Fisica|Mecanica Clasica
+4|Gloria Suarez|3185412369|gsuarez@unisabana.edu.co|Humanidades|Filosofia
+5|Felipe Cardona|3127845236|fcardona@unisabana.edu.co|Ingenieria de Sistemas|Bases de Datos
+6|Patricia Leal|3145236987|pleal@unisabana.edu.co|Derecho|Derecho Comercial

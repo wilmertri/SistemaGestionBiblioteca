@@ -1,0 +1,7 @@
+1|978-84-376-0494-7|Cien Anos de Soledad|Gabriel Garcia Marquez|Sudamericana|1967|3|NOVELA
+2|978-0-13-468599-1|Clean Code|Robert C. Martin|Prentice Hall|2008|5|TECNOLOGIA
+3|978-958-42-6041-4|Historia de Colombia|Marco Palacios|Editorial Planeta|2002|2|HISTORIA
+4|978-0-06-112008-4|To Kill a Mockingbird|Harper Lee|HarperCollins|1960|4|CLASICO
+5|978-607-07-0453-9|Calculo Diferencial|James Stewart|Cengage Learning|2012|6|MATEMATICAS
+6|978-958-42-5019-4|El Coronel no tiene quien le escriba|Gabriel Garcia Marquez|Oveja Negra|1961|3|NOVELA
+7|978-0-201-63361-0|The Pragmatic Programmer|David Thomas|Addison-Wesley|1999|2|TECNOLOGIA
